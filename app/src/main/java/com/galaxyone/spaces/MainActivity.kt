@@ -18,9 +18,8 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.filled.ArrowDownward
 import androidx.compose.material.icons.filled.MoreVert
-import androidx.compose.material.icons.filled.PhoneAndroid
+import androidx.compose.material.icons.filled.Refresh
 import androidx.compose.material.icons.filled.Settings
 import androidx.compose.material3.*
 import androidx.compose.runtime.*
@@ -162,11 +161,12 @@ fun GalaxyOneSpacesScreen() {
                         .background(CobaltBlue),
                     contentAlignment = Alignment.Center
                 ) {
-                    Icon(
-                        imageVector = Icons.Default.PhoneAndroid,
-                        contentDescription = null,
-                        tint = Color.White,
-                        modifier = Modifier.size(18.dp)
+                    Box(
+                        modifier = Modifier
+                            .width(12.dp)
+                            .height(18.dp)
+                            .clip(RoundedCornerShape(3.dp))
+                            .border(2.dp, Color.White, RoundedCornerShape(3.dp))
                     )
                 }
                 Text(
@@ -218,7 +218,7 @@ fun GalaxyOneSpacesScreen() {
                     contentAlignment = Alignment.Center
                 ) {
                     Icon(
-                        imageVector = Icons.Default.ArrowDownward,
+                        imageVector = Icons.Default.Refresh,
                         contentDescription = null,
                         tint = Color(0xFF9AC2FF),
                         modifier = Modifier.size(20.dp)
@@ -354,7 +354,8 @@ fun GalaxyOneSpacesScreen() {
                             ) {
                                 Box(
                                     modifier = Modifier
-                                        .size(6.dp, 12.dp)
+                                        .width(6.dp)
+                                        .height(12.dp)
                                         .clip(RoundedCornerShape(2.dp))
                                         .background(Color.White)
                                 )
